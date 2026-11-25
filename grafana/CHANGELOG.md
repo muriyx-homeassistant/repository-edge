@@ -1,5 +1,12 @@
 # Changelog
 
+## 84995e6
+
+- Merge pull request \#28 from muriyx-homeassistant/renovate/grafana-grafana-13.x ([84995e6](https://github.com/muriyx-homeassistant/app-grafana/commit/84995e65fa88c49717b3dcea6984f2fec3891288))
+- ⬆️ Update grafana/grafana to v13.3.2 ([b565f96](https://github.com/muriyx-homeassistant/app-grafana/commit/b565f96bfdc2501b7b5a502eadccacc15f12a7c3))
+
+[Full changelog](https://github.com/muriyx-homeassistant/app-grafana/compare/a86fc7d6d19f836dceff8268bb98ce4c5656d097...84995e65fa88c49717b3dcea6984f2fec3891288)
+
 ## a86fc7d
 
 - Merge pull request \#26 from muriyx-homeassistant/renovate/grafana-grafana-13.x ([a86fc7d](https://github.com/muriyx-homeassistant/app-grafana/commit/a86fc7d6d19f836dceff8268bb98ce4c5656d097))
