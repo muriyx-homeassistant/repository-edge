@@ -1,5 +1,12 @@
 # Changelog
 
+## dda3c13
+
+- Merge pull request \#29 from muriyx-homeassistant/renovate/app-base-image ([dda3c13](https://github.com/muriyx-homeassistant/app-grafana/commit/dda3c13c4616f82319988ff79c4d4514dbb91951))
+- ⬆️ Update App base image to v9.6.0 ([e7f52ee](https://github.com/muriyx-homeassistant/app-grafana/commit/e7f52ee9b65f59832424fd3e5f2c417f8049dec6))
+
+[Full changelog](https://github.com/muriyx-homeassistant/app-grafana/compare/84995e65fa88c49717b3dcea6984f2fec3891288...dda3c13c4616f82319988ff79c4d4514dbb91951)
+
 ## 84995e6
 
 - Merge pull request \#28 from muriyx-homeassistant/renovate/grafana-grafana-13.x ([84995e6](https://github.com/muriyx-homeassistant/app-grafana/commit/84995e65fa88c49717b3dcea6984f2fec3891288))
