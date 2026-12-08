@@ -1,6 +1,6 @@
 ---
 name: Grafana
-version: "5d9d06d"
+version: "655cd77"
 slug: grafana
 description: The open platform for beautiful analytics and monitoring with VictoriaMetrics datasource support
 url: https://github.com/muriyx-homeassistant/app-grafana
