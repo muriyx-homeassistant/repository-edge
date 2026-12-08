@@ -1,5 +1,12 @@
 # Changelog
 
+## 5d9d06d
+
+- Merge pull request \#27 from muriyx-homeassistant/renovate/victoriametrics-victoriametrics-datasource-1.x ([5d9d06d](https://github.com/muriyx-homeassistant/app-grafana/commit/5d9d06dba889ee7c52347e726565915d8c6d3d6a))
+- ⬆️ Update VictoriaMetrics/victoriametrics-datasource to v1.0.3 ([547a316](https://github.com/muriyx-homeassistant/app-grafana/commit/547a316f20a71a4b169638e8b97c70ce3122016d))
+
+[Full changelog](https://github.com/muriyx-homeassistant/app-grafana/compare/dda3c13c4616f82319988ff79c4d4514dbb91951...5d9d06dba889ee7c52347e726565915d8c6d3d6a)
+
 ## dda3c13
 
 - Merge pull request \#29 from muriyx-homeassistant/renovate/app-base-image ([dda3c13](https://github.com/muriyx-homeassistant/app-grafana/commit/dda3c13c4616f82319988ff79c4d4514dbb91951))
